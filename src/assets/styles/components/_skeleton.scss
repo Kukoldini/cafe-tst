@@ -1,0 +1,31 @@
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--color-border) 0%,
+    var(--color-background) 50%,
+    var(--color-border) 100%
+  );
+  background-size: 200% 100%;
+  animation: skeleton-loading 1.5s infinite;
+  border-radius: var(--radius-sm);
+}
+
+.skeleton--text {
+  height: 16px;
+  width: 100%;
+}
+
+.skeleton--image {
+  width: 100%;
+  min-height: 150px;
+}
+
+.skeleton--card {
+  border-radius: var(--radius-md);
+}
+
+.skeleton--list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}

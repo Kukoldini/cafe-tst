@@ -1,0 +1,12 @@
+.menu-item-page {
+  min-height: 100vh;
+  background-color: var(--color-background);
+}
+
+.menu-item-page__loading,
+.menu-item-page__not-found {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
